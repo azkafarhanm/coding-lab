@@ -1,0 +1,7 @@
+# Python virtual environment and cache: recreated on each computer
+.venv/
+__pycache__/
+*.pyc
+
+# Windows download markers
+*:Zone.Identifier
